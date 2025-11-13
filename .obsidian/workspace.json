@@ -22,22 +22,6 @@
             }
           }
         ]
-      },
-      {
-        "id": "6e5af37f34505db5",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "cac4df3e747eadfc",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
-            }
-          }
-        ]
       }
     ],
     "direction": "vertical"
@@ -187,11 +171,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "4a915807c427c707",
+  "active": "9da2a34853c38bf3",
   "lastOpenFiles": [
     "Welcome.md",
-    "README.md",
     "New page as a test if this git repo thingy works.md",
+    "README.md",
     "create a link.md"
   ]
 }

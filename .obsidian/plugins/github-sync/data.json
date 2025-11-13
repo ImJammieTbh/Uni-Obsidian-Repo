@@ -1,5 +1,5 @@
 {
-  "remoteURL": "https://github.com/ImJammieTbh/Uni-Obsidian-Repo.git",
+  "remoteURL": "git@github.com:ImJammieTbh/Uni-Obsidian-Repo.git",
   "gitLocation": "",
   "syncinterval": 5,
   "isSyncOnLoad": false,
